@@ -1,0 +1,402 @@
+[
+  {
+    "question": "What steps do I follow to buy something?",
+    "expected_faq_id": 1
+  },
+  {
+    "question": "ShopEase pe order kaise place karu?",
+    "expected_faq_id": 1
+  },
+  {
+    "question": "Where can I check my order's current status?",
+    "expected_faq_id": 2
+  },
+  {
+    "question": "Mera order abhi kahan hai kaise pata chalega?",
+    "expected_faq_id": 2
+  },
+  {
+    "question": "Is it possible to change my order after checkout?",
+    "expected_faq_id": 3
+  },
+  {
+    "question": "Order place karne ke baad change kar sakta hu kya?",
+    "expected_faq_id": 3
+  },
+  {
+    "question": "How many days does delivery usually take?",
+    "expected_faq_id": 4
+  },
+  {
+    "question": "Mera parcel kitne din mein deliver hoga?",
+    "expected_faq_id": 4
+  },
+  {
+    "question": "What is the minimum order amount for free delivery?",
+    "expected_faq_id": 5
+  },
+  {
+    "question": "Free shipping ke liye kitne ka order karna padega?",
+    "expected_faq_id": 5
+  },
+  {
+    "question": "Can ShopEase deliver products outside India?",
+    "expected_faq_id": 6
+  },
+  {
+    "question": "Kya India ke bahar bhi delivery hoti hai?",
+    "expected_faq_id": 6
+  },
+  {
+    "question": "Within how many days can I return an item?",
+    "expected_faq_id": 7
+  },
+  {
+    "question": "Product return karne ke liye kitne din milte hain?",
+    "expected_faq_id": 7
+  },
+  {
+    "question": "What is the procedure to send back a product?",
+    "expected_faq_id": 8
+  },
+  {
+    "question": "Mujhe product wapas karna hai, kaise karu?",
+    "expected_faq_id": 8
+  },
+  {
+    "question": "Which products are excluded from returns?",
+    "expected_faq_id": 9
+  },
+  {
+    "question": "Kaunse items return nahi kar sakte?",
+    "expected_faq_id": 9
+  },
+  {
+    "question": "How many days will my refund take?",
+    "expected_faq_id": 10
+  },
+  {
+    "question": "Refund kab tak aayega?",
+    "expected_faq_id": 10
+  },
+  {
+    "question": "Where will my refunded money be credited?",
+    "expected_faq_id": 11
+  },
+  {
+    "question": "Refund ka paisa bank mein aayega ya original payment method mein?",
+    "expected_faq_id": 11
+  },
+  {
+    "question": "Are delivery fees included in the refund?",
+    "expected_faq_id": 12
+  },
+  {
+    "question": "Shipping charges bhi refund honge kya?",
+    "expected_faq_id": 12
+  },
+  {
+    "question": "What are the available payment options?",
+    "expected_faq_id": 13
+  },
+  {
+    "question": "UPI aur card se payment kar sakte hain kya?",
+    "expected_faq_id": 13
+  },
+  {
+    "question": "Does ShopEase provide a pay-on-delivery option?",
+    "expected_faq_id": 14
+  },
+  {
+    "question": "Cash on Delivery available hai kya?",
+    "expected_faq_id": 14
+  },
+  {
+    "question": "What should I do when my online transaction fails?",
+    "expected_faq_id": 15
+  },
+  {
+    "question": "Payment fail ho gaya lekin paise kat gaye, kya karu?",
+    "expected_faq_id": 15
+  },
+  {
+    "question": "Where should I enter my promotional code?",
+    "expected_faq_id": 16
+  },
+  {
+    "question": "Checkout pe coupon code kaise lagau?",
+    "expected_faq_id": 16
+  },
+  {
+    "question": "Can I combine two promotional codes on one purchase?",
+    "expected_faq_id": 17
+  },
+  {
+    "question": "Ek order pe do coupons use kar sakta hu?",
+    "expected_faq_id": 17
+  },
+  {
+    "question": "Why does my discount code show as invalid?",
+    "expected_faq_id": 18
+  },
+  {
+    "question": "Mera coupon apply nahi ho raha, kya problem hai?",
+    "expected_faq_id": 18
+  },
+  {
+    "question": "How do I register a new ShopEase account?",
+    "expected_faq_id": 19
+  },
+  {
+    "question": "ShopEase pe naya account kaise banau?",
+    "expected_faq_id": 19
+  },
+  {
+    "question": "How can I recover access if I forgot my password?",
+    "expected_faq_id": 20
+  },
+  {
+    "question": "Password bhool gaya hu, reset kaise karu?",
+    "expected_faq_id": 20
+  },
+  {
+    "question": "Is it possible to update my account email?",
+    "expected_faq_id": 21
+  },
+  {
+    "question": "Registered email ID change kar sakta hu kya?",
+    "expected_faq_id": 21
+  },
+  {
+    "question": "Am I allowed to cancel a purchase before dispatch?",
+    "expected_faq_id": 22
+  },
+  {
+    "question": "Shipping se pehle order cancel ho sakta hai kya?",
+    "expected_faq_id": 22
+  },
+  {
+    "question": "Where can I find the option to cancel my order?",
+    "expected_faq_id": 23
+  },
+  {
+    "question": "Mera order cancel karne ka process kya hai?",
+    "expected_faq_id": 23
+  },
+  {
+    "question": "Will I get my money back if I cancel a prepaid order?",
+    "expected_faq_id": 24
+  },
+  {
+    "question": "Prepaid order cancel karne par refund milega kya?",
+    "expected_faq_id": 24
+  },
+  {
+    "question": "Where can I see whether an item is currently in stock?",
+    "expected_faq_id": 25
+  },
+  {
+    "question": "Product stock mein hai ya nahi kaise check karu?",
+    "expected_faq_id": 25
+  },
+  {
+    "question": "Can I place an order for an unavailable product?",
+    "expected_faq_id": 26
+  },
+  {
+    "question": "Out of stock item abhi order kar sakta hu kya?",
+    "expected_faq_id": 26
+  },
+  {
+    "question": "Can I receive an alert when an item becomes available again?",
+    "expected_faq_id": 27
+  },
+  {
+    "question": "Product restock hone par notification kaise milega?",
+    "expected_faq_id": 27
+  },
+  {
+    "question": "How can I get in touch with the customer care team?",
+    "expected_faq_id": 28
+  },
+  {
+    "question": "Customer support se contact kaise karu?",
+    "expected_faq_id": 28
+  },
+  {
+    "question": "At what times is customer service available?",
+    "expected_faq_id": 29
+  },
+  {
+    "question": "Customer care subah kitne baje se shaam kitne baje tak available hai?",
+    "expected_faq_id": 29
+  },
+  {
+    "question": "How quickly does customer support respond to messages?",
+    "expected_faq_id": 30
+  },
+  {
+    "question": "Support team reply dene mein kitna time leti hai?",
+    "expected_faq_id": 30
+  },
+  {
+    "question": "Do you sell gaming laptops?",
+    "expected_faq_id": null
+  },
+  {
+    "question": "Kya aap refurbished phones bechte ho?",
+    "expected_faq_id": null
+  },
+  {
+    "question": "Can I place a bulk order of 500 units for my company?",
+    "expected_faq_id": null
+  },
+  {
+    "question": "Kya aap corporate customers ko wholesale rates dete ho?",
+    "expected_faq_id": null
+  },
+  {
+    "question": "Can I schedule my delivery for a specific date?",
+    "expected_faq_id": null
+  },
+  {
+    "question": "Delivery boy ka phone number milega kya?",
+    "expected_faq_id": null
+  },
+  {
+    "question": "Can I choose which courier company delivers my package?",
+    "expected_faq_id": null
+  },
+  {
+    "question": "Kya Sunday ko bhi parcel deliver hota hai?",
+    "expected_faq_id": null
+  },
+  {
+    "question": "Can I return a product without its original invoice?",
+    "expected_faq_id": null
+  },
+  {
+    "question": "Return pickup ke liye courier kab aayega?",
+    "expected_faq_id": null
+  },
+  {
+    "question": "Can I exchange a shirt for a different size instead of returning it?",
+    "expected_faq_id": null
+  },
+  {
+    "question": "Kya used product ko exchange kar sakte hain?",
+    "expected_faq_id": null
+  },
+  {
+    "question": "Why has my specific refund been rejected after inspection?",
+    "expected_faq_id": null
+  },
+  {
+    "question": "Mere refund ka transaction reference number kya hai?",
+    "expected_faq_id": null
+  },
+  {
+    "question": "Can I receive my refund as ShopEase wallet credits?",
+    "expected_faq_id": null
+  },
+  {
+    "question": "Refund par interest bhi milega kya agar late ho gaya?",
+    "expected_faq_id": null
+  },
+  {
+    "question": "Do you provide no-cost EMI for expensive products?",
+    "expected_faq_id": null
+  },
+  {
+    "question": "Kya Bitcoin se payment kar sakte hain?",
+    "expected_faq_id": null
+  },
+  {
+    "question": "Can I split the payment between two credit cards?",
+    "expected_faq_id": null
+  },
+  {
+    "question": "UPI payment par extra cashback kitna milega?",
+    "expected_faq_id": null
+  },
+  {
+    "question": "What is the discount percentage for students?",
+    "expected_faq_id": null
+  },
+  {
+    "question": "Diwali sale mein maximum kitna discount milega?",
+    "expected_faq_id": null
+  },
+  {
+    "question": "Can I transfer my unused coupon to another customer?",
+    "expected_faq_id": null
+  },
+  {
+    "question": "Kya birthday pe special discount milta hai?",
+    "expected_faq_id": null
+  },
+  {
+    "question": "Can I delete my ShopEase account permanently?",
+    "expected_faq_id": null
+  },
+  {
+    "question": "Kya bina account banaye guest checkout kar sakte hain?",
+    "expected_faq_id": null
+  },
+  {
+    "question": "Can I enable two-factor authentication for my account?",
+    "expected_faq_id": null
+  },
+  {
+    "question": "Mere account mein kisi aur ne login kiya hai, kaise check karu?",
+    "expected_faq_id": null
+  },
+  {
+    "question": "Can I cancel only one item from a multi-item order?",
+    "expected_faq_id": null
+  },
+  {
+    "question": "Order cancel karne par coupon dobara use kar sakta hu?",
+    "expected_faq_id": null
+  },
+  {
+    "question": "Will my loyalty points be restored after cancellation?",
+    "expected_faq_id": null
+  },
+  {
+    "question": "Cancel kiya hua order wapas activate ho sakta hai kya?",
+    "expected_faq_id": null
+  },
+  {
+    "question": "When exactly will the blue iPhone 15 be restocked?",
+    "expected_faq_id": null
+  },
+  {
+    "question": "Kya aap upcoming products ki pre-booking lete ho?",
+    "expected_faq_id": null
+  },
+  {
+    "question": "Can I reserve the last available item without paying?",
+    "expected_faq_id": null
+  },
+  {
+    "question": "Kya product mere nearest physical store mein available hai?",
+    "expected_faq_id": null
+  },
+  {
+    "question": "Can customer support install software on my laptop remotely?",
+    "expected_faq_id": null
+  },
+  {
+    "question": "Kya support team WhatsApp pe available hai?",
+    "expected_faq_id": null
+  },
+  {
+    "question": "Can I file a formal complaint against a delivery agent?",
+    "expected_faq_id": null
+  },
+  {
+    "question": "ShopEase ka founder kaun hai aur company kab shuru hui?",
+    "expected_faq_id": null
+  }
+]
