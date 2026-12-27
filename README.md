@@ -222,18 +222,6 @@ A false hit is counted when the returned FAQ ID differs from the test case's exp
 
 The benchmark builds the cache before timing questions. Request logging is included in the benchmark's end-to-end timing. The request log's own latency is measured before the log write.
 
-## Operational considerations
-
-- The index and expiry timestamps live in memory. Restarting or rebuilding resets their age. Expired entries are rejected until the index is rebuilt.
-- Only the highest-scoring candidate is considered. A rejected candidate does not trigger a search for the next match.
-- Personal-data and negation checks use limited heuristics. They can miss cases or reject valid queries.
-- Requests are appended to `data/requests.jsonl`, including the original question. The log may contain personal information. Review its contents before sharing or publishing it.
-- The `tokens_used` log field is currently recorded as zero and does not measure actual token usage.
-- The project exposes Python functions and command-line scripts. It does not include an HTTP service, persistent vector storage, or a deployment configuration.
-
-For a production deployment, evaluate representative traffic, define acceptable false-hit rates, monitor latency and generation failures, and establish appropriate log retention. Persistent expiry, tenant separation, and stage-level profiling remain possible future improvements.
-
-
 ## Demo video
 
 A YouTube walkthrough can show a semantic cache hit, an Ollama response on a miss, and the demonstration summary.
