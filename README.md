@@ -267,6 +267,6 @@ The handler appends JSON Lines records to `data/requests.jsonl`. Each record inc
 3. **Improve cache refresh.** Define how updated FAQs enter the index and how expired entries are refreshed without restarting the process.
 4. **Evaluate service integration.** If an HTTP interface is needed, define its request and response contract and measure behavior under concurrent load.
 
-These are proposed priorities. The [project roadmap](#project-roadmap) summarizes the broader work.
+These are proposed priorities.
 
 
